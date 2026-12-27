@@ -1,0 +1,17 @@
+# Catalytic engine work
+
+Start with README.md for the 21-level example. Compare total mean work in a single driven stroke. The catalyst returns exactly as a marginal and can correlate with the spent pair. The block has d independent copies and no catalyst.
+
+## By question
+
+- What resources are counted? science/frontier.md defines the unit-gap model and heat signs, then proves the common efficiency bound by majorization and cycles.
+- What does the controller actually do? science/cycle.md constructs both permutations, solves the return condition and proves optimal work at maximum efficiency when the reduced denominator q equals d.
+- Is block work optimized over all unitaries? science/block.md gives the exact score sorting rule, and the tail argument for a relaxed efficiency target.
+- Which temperature ratios work? science/rates.md gives the scaling, arithmetic examples and conditions for a nonempty window. The hot inverse temperature is fixed and the cold one is 1.
+- What is inherited? references/RELATED_WORK.md and references/references.bib.
+
+## Study and reproduction
+
+Read learning/CATALYSIS_BRIDGE.md with learning/MILESTONES.md, then trace the example through the four science files in the order above. For finite verification see verification/README.md and run python3 verification/verify.py against verification/expected.txt.
+
+Keep the basic single-channel cycle distinct from the full cycle. Neither the exact catalytic optimum with spare levels nor power at finite time follows from the scaling result.
